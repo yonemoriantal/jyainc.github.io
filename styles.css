@@ -12,6 +12,8 @@
   --steel-light: #4a90d9;
   --gold: #b89146;
   --gold-soft: #d4bc86;
+  --af1-red: #B22234;
+  --af1-red-deep: #8F1B29;
   --white: #ffffff;
   --slate: #f4f7fb;
   --ink: #1a2740;
@@ -95,6 +97,7 @@ button:focus-visible {
   z-index: 100;
   background: rgba(11, 26, 46, 0.96);
   border-bottom: 3px solid var(--gold);
+  box-shadow: 0 2px 0 var(--af1-red);
   backdrop-filter: blur(10px);
 }
 
@@ -343,9 +346,13 @@ button:focus-visible {
 }
 
 .rule {
-  width: 52px;
+  width: 56px;
   height: 3px;
-  background: var(--gold);
+  background: linear-gradient(
+    to right,
+    var(--gold) 0 40px,
+    var(--af1-red) 40px 56px
+  );
   margin-bottom: 1.2rem;
 }
 
@@ -648,8 +655,9 @@ td:first-child {
   background: var(--navy);
   color: var(--white);
   border-radius: var(--radius);
+  border-top: 3px solid var(--af1-red);
   padding: 1.4rem 1.35rem 1.5rem;
-  box-shadow: var(--shadow);
+  box-shadow: var(--shadow), inset 0 1px 0 var(--af1-red-deep);
 }
 
 .facts-card h3 {
@@ -697,6 +705,7 @@ td:first-child {
   background: var(--navy);
   color: #c5d4e8;
   border-top: 3px solid var(--gold);
+  box-shadow: inset 0 2px 0 var(--af1-red);
   padding: 2.4rem 0 2rem;
 }
 
@@ -762,6 +771,7 @@ td:first-child {
     gap: 0;
     padding: 0.4rem 5% 1rem;
     border-bottom: 3px solid var(--gold);
+    box-shadow: 0 2px 0 var(--af1-red);
   }
 
   .nav-menu.open {
