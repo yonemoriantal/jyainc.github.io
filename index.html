@@ -3,549 +3,603 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>JYA Inc. — Mission-Critical Project Controls</title>
-  <meta name="description" content="JYA Inc. provides mission-critical project controls, federal contractor integration, BIM/VDC strategy, cost engineering, and compliance-aligned documentation for high-assurance programs worldwide." />
-  <meta name="keywords" content="JYA Inc, project controls, federal contracting, BIM, VDC, cost engineering, TS/SCI, LEED, mission-critical, Omaha, Nebraska" />
+
+  <!-- Primary SEO. Update title and description here if the firm positioning changes. -->
+  <title>JYA Inc. | Cost Engineering, Pre-Construction Estimating &amp; Project Controls</title>
+  <meta name="description" content="JYA Inc. is a Plattsmouth, Nebraska small business providing federal cost engineering, pre-construction estimating, DD Form 1391 support, and project controls. UEI ZC7RMSNUJH81, CAGE 1Z2V0, SAM.gov registered." />
+  <meta name="keywords" content="JYA Inc, cost engineering, pre-construction estimating, project controls, DD Form 1391, MILCON, EVMS, BIM, TS/SCI, Plattsmouth, Omaha, Offutt AFB, Nebraska" />
   <meta name="author" content="JYA Inc." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://jyainc.com/" />
 
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root {
-      --navy: #0b1a2e;
-      --slate: #1e2d40;
-      --steel: #3a4f66;
-      --accent: #4a90d9;
-      --white: #ffffff;
-      --divider: #2c3e55;
-      --text-main: #d0d8e2;
-      --text-muted: #8a9bb0;
-      --max-width: 1120px;
-    }
-    html { scroll-behavior: smooth; font-size: 16px; }
-    body {
-      font-family: 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif;
-      background: var(--navy);
-      color: var(--text-main);
-      line-height: 1.7;
-    }
-    a { color: var(--accent); text-decoration: none; transition: color .2s; }
-    a:hover { color: var(--white); }
-    .container { width: 90%; max-width: var(--max-width); margin: 0 auto; }
+  <!-- Open Graph -->
+  <meta property="og:title" content="JYA Inc. | Cost Engineering, Pre-Construction Estimating &amp; Project Controls" />
+  <meta property="og:description" content="Federal cost engineering, design-phase estimating, DD Form 1391 programming support, and project controls from Plattsmouth, Nebraska. SAM.gov registered small business." />
+  <meta property="og:url" content="https://jyainc.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:site_name" content="JYA Inc." />
 
-    /* NAVIGATION */
-    nav {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 100;
-      background: rgba(11, 26, 46, .92);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--divider);
-    }
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="JYA Inc. | Cost Engineering, Pre-Construction Estimating &amp; Project Controls" />
+  <meta name="twitter:description" content="Federal cost engineering, pre-construction estimating, and project controls. UEI ZC7RMSNUJH81 · CAGE 1Z2V0 · Plattsmouth, Nebraska." />
 
-    .nav-container {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: .85rem 0;
-      gap: 1rem;
-      flex-wrap: wrap;
-    }
+  <link rel="stylesheet" href="styles.css" />
 
-    .brand {
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: var(--white);
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      white-space: nowrap;
-      text-decoration: none;
-    }
-    .brand span { color: var(--accent); }
-
-    .nav-menu {
-      list-style: none;
-      display: flex;
-      gap: 1.35rem;
-      flex-wrap: nowrap;
-      align-items: center;
-    }
-
-    .nav-menu li a {
-      font-size: .82rem;
-      font-weight: 500;
-      color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: .08em;
-      white-space: nowrap;
-    }
-    .nav-menu li a:hover { color: var(--white); }
-
-    .nav-toggle {
-      display: none;
-      background: none;
-      border: none;
-      cursor: pointer;
-      padding: .25rem;
-    }
-    .nav-toggle span {
-      display: block;
-      width: 22px;
-      height: 2px;
-      background: var(--text-main);
-      margin: 5px 0;
-    }
-
-    @media (max-width: 900px) {
-      .nav-toggle { display: block; }
-      .nav-menu {
-        display: none;
-        width: 100%;
-        flex-direction: column;
-        padding: 1rem 0;
-        gap: .8rem;
-        order: 3;
-      }
-      .nav-menu.open { display: flex; }
-    }
-
-    /* HERO */
-    .hero {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 8rem 0 6rem;
-      background:
-        radial-gradient(ellipse at 30% 20%, rgba(74,144,217,.08) 0%, transparent 60%),
-        radial-gradient(ellipse at 70% 80%, rgba(74,144,217,.05) 0%, transparent 50%),
-        var(--navy);
-    }
-    .hero h1 {
-      font-size: clamp(2.2rem, 5vw, 3.6rem);
-      font-weight: 700;
-      color: var(--white);
-      line-height: 1.15;
-      margin-bottom: 1rem;
-    }
-    .hero h1 span { color: var(--accent); }
-    .hero .subtitle {
-      font-size: clamp(1rem, 2vw, 1.25rem);
-      color: var(--text-muted);
-      max-width: 680px;
-      margin: 0 auto 1.5rem;
-      line-height: 1.65;
-    }
-    .hero .credentials {
-      font-size: .8rem;
-      color: var(--steel);
-      letter-spacing: .06em;
-      text-transform: uppercase;
-      font-family: 'Cascadia Code', monospace;
-      margin-bottom: 2.5rem;
-    }
-    .hero .cta-row {
-      display: flex;
-      gap: 1rem;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-    .btn {
-      display: inline-block;
-      padding: 0.85rem 2.2rem;
-      border-radius: 4px;
-      font-size: .85rem;
-      font-weight: 600;
-      letter-spacing: .04em;
-      text-transform: uppercase;
-      transition: all .3s ease;
-    }
-    .btn-primary { background: var(--accent); color: var(--white); }
-    .btn-primary:hover { background: #3670b0; transform: translateY(-2px); }
-    .btn-outline {
-      border: 1px solid var(--steel);
-      color: var(--text-main);
-      background: transparent;
-    }
-    .btn-outline:hover { background: var(--steel); color: var(--white); border-color: var(--accent); }
-
-    /* SECTIONS */
-    section { padding: 5rem 0; }
-    section:nth-child(even) { background: var(--slate); }
-    .section-label {
-      font-size: .7rem;
-      text-transform: uppercase;
-      letter-spacing: .16em;
-      color: var(--accent);
-      font-weight: 600;
-      margin-bottom: .5rem;
-    }
-    .section-title {
-      font-size: clamp(1.5rem, 3vw, 2rem);
-      font-weight: 700;
-      color: var(--white);
-      margin-bottom: 1rem;
-    }
-    .section-intro {
-      max-width: 720px;
-      color: var(--text-muted);
-      margin-bottom: 2.5rem;
-      line-height: 1.7;
-    }
-    .divider {
-      width: 48px;
-      height: 3px;
-      background: var(--accent);
-      border-radius: 2px;
-      margin-bottom: 2rem;
-    }
-
-    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
-    .about-text p { margin-bottom: 1rem; }
-    .about-highlights { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
-    .highlight-card, .service-card {
-      background: var(--navy);
-      border: 1px solid var(--divider);
-      border-radius: 6px;
-      padding: 1.5rem;
-      transition: transform 0.3s ease, border-color 0.3s ease;
-    }
-    .highlight-card:hover, .service-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--accent);
-    }
-    .highlight-card .number { font-size: 1.8rem; font-weight: 700; color: var(--accent); }
-    .highlight-card .label { font-size: .78rem; color: var(--text-muted); margin-top: .35rem; text-transform: uppercase; letter-spacing: .06em; }
-
-    @media (max-width: 768px) { .about-grid { grid-template-columns: 1fr; } }
-
-    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
-    .service-card h3 { font-size: 1.05rem; font-weight: 600; color: var(--white); margin-bottom: .6rem; }
-    .service-card p { font-size: .9rem; color: var(--text-muted); }
-    .service-icon {
-      width: 40px; height: 40px;
-      display: flex; align-items: center; justify-content: center;
-      background: rgba(74,144,217,.1);
-      border-radius: 8px;
-      margin-bottom: 1rem;
-      color: var(--accent);
-      font-size: 1.1rem;
-    }
-
-    .cap-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
-    .cap-item {
-      display: flex; align-items: center; gap: .75rem;
-      padding: 1rem 1.2rem;
-      border-radius: 6px;
-      background: var(--slate);
-      border: 1px solid var(--divider);
-    }
-    .cap-item .cap-icon { color: var(--accent); font-size: 1rem; flex-shrink: 0; }
-    .cap-item span { font-size: .88rem; color: var(--text-main); }
-
-    .table-wrap { overflow-x: auto; }
-    table { width: 100%; border-collapse: collapse; font-size: .85rem; }
-    thead { background: var(--accent); }
-    thead th {
-      padding: .85rem 1rem;
-      text-align: left;
-      font-weight: 600;
-      color: var(--white);
-      text-transform: uppercase;
-      letter-spacing: .06em;
-      font-size: .72rem;
-    }
-    tbody tr { border-bottom: 1px solid var(--divider); }
-    tbody tr:hover { background: rgba(74,144,217,.06); }
-    tbody td { padding: .8rem 1rem; color: var(--text-main); vertical-align: top; }
-    tbody td:first-child { font-weight: 600; color: var(--white); }
-
-    .exp-timeline { position: relative; padding-left: 2rem; }
-    .exp-timeline::before {
-      content: '';
-      position: absolute;
-      left: 0; top: 0; bottom: 0;
-      width: 2px;
-      background: var(--divider);
-    }
-    .exp-item { position: relative; margin-bottom: 2.5rem; }
-    .exp-item::before {
-      content: '';
-      position: absolute;
-      left: -2rem; top: .45rem;
-      width: 10px; height: 10px;
-      background: var(--accent);
-      border-radius: 50%;
-      border: 2px solid var(--navy);
-    }
-    .exp-item h3 { font-size: 1.05rem; font-weight: 600; color: var(--white); margin-bottom: .3rem; }
-    .exp-item .exp-role { font-size: .82rem; color: var(--accent); text-transform: uppercase; letter-spacing: .04em; margin-bottom: .5rem; }
-    .exp-item p { font-size: .9rem; color: var(--text-muted); }
-
-    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
-    .contact-info-item { display: flex; gap: .75rem; align-items: flex-start; margin-bottom: 1.4rem; }
-    .contact-info-item .ci-icon { color: var(--accent); font-size: 1rem; margin-top: .2rem; flex-shrink: 0; }
-    .contact-info-item .ci-label { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--text-muted); margin-bottom: .15rem; }
-    .contact-info-item .ci-value { font-size: .95rem; color: var(--white); }
-
-    .contact-form input,
-    .contact-form textarea {
-      width: 100%;
-      padding: .75rem 1rem;
-      margin-bottom: 1rem;
-      background: var(--navy);
-      border: 1px solid var(--divider);
-      border-radius: 4px;
-      color: var(--text-main);
-      font-size: .9rem;
-    }
-    .contact-form input:focus,
-    .contact-form textarea:focus { outline: none; border-color: var(--accent); }
-    .contact-form textarea { min-height: 120px; resize: vertical; }
-    .contact-form .btn { width: 100%; }
-
-    @media (max-width: 768px) { .contact-grid { grid-template-columns: 1fr; } }
-
-    footer {
-      background: var(--navy);
-      border-top: 1px solid var(--divider);
-      padding: 2.5rem 0;
-      text-align: center;
-    }
-    footer p { font-size: .78rem; color: var(--text-muted); }
-    footer .footer-links { margin-top: .5rem; }
-    footer .footer-links a { font-size: .75rem; color: var(--steel); margin: 0 .5rem; }
-    footer .footer-links a:hover { color: var(--accent); }
-  </style>
+  <!-- Structured data for search engines. Keep email, UEI, CAGE, and NAICS in sync with the Contact section. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "JYA Inc.",
+    "legalName": "JYA, INC.",
+    "url": "https://jyainc.com/",
+    "email": "jyainc@outlook.com",
+    "telephone": "+1-402-430-5418",
+    "image": "https://jyainc.com/Flag_of_the_United_States.svg.webp",
+    "description": "JYA Inc. provides cost engineering, pre-construction and design-phase estimating, DD Form 1391 programming support, project controls, BIM and quantity support, and owner's-representative services for federal, defense, and selected commercial work.",
+    "foundingDate": "2017-02-24",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "302 Prairie Road",
+      "addressLocality": "Plattsmouth",
+      "addressRegion": "NE",
+      "postalCode": "68048",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Plattsmouth" },
+      { "@type": "City", "name": "Omaha" },
+      { "@type": "State", "name": "Nebraska" },
+      { "@type": "State", "name": "Iowa" },
+      { "@type": "Country", "name": "United States" },
+      { "@type": "Place", "name": "Nationwide" }
+    ],
+    "founder": {
+      "@type": "Person",
+      "name": "John Yonemori-Antal",
+      "jobTitle": "Owner",
+      "sameAs": "https://www.linkedin.com/in/jya402"
+    },
+    "identifier": [
+      { "@type": "PropertyValue", "name": "UEI", "value": "ZC7RMSNUJH81" },
+      { "@type": "PropertyValue", "name": "CAGE", "value": "1Z2V0" },
+      { "@type": "PropertyValue", "name": "Nebraska Vendor ID", "value": "3160456" },
+      { "@type": "PropertyValue", "name": "Nebraska Contractor Registration", "value": "24979-26" }
+    ],
+    "naics": "541330",
+    "knowsAbout": [
+      "Cost engineering",
+      "Pre-construction estimating",
+      "DD Form 1391 programming",
+      "Project controls",
+      "Earned value management",
+      "BIM and quantity takeoff",
+      "Federal construction support"
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "JYA Inc. services",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cost Engineering and Pre-Construction Estimating" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "DD Form 1391 Programming Support" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Project Controls, Scheduling, and EVMS" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "BIM/VDC and Quantity Support" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Owner's Representative and Federal/GC Integration" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "HOMES/HEAR and Energy Support" } }
+      ]
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/jya402",
+      "https://jya-rural-engineering.com",
+      "https://homes-hear-specialist.com"
+    ]
+  }
+  </script>
 </head>
-
 <body>
-  <!-- NAVIGATION -->
-  <nav aria-label="Main navigation">
-    <div class="container nav-container">
-      
-      <a href="#home" class="brand">
-        <!-- Fixed flag image path -->
-        <img src="Flag_of_the_United_States.svg.webp" alt="American flag" width="42" height="28"
-             style="vertical-align: middle; margin-right: 10px; border-radius: 3px; box-shadow: 0 1px 3px rgba(0,0,0,0.3);"
-             onerror="this.style.display='none'">
-        JYA<span>.</span>
+  <!--
+    JYA Inc. public website for https://jyainc.com
+    Edit visible copy in this file. Styles live in styles.css.
+    Contact email: jyainc@outlook.com
+    Stamped professional-engineer deliverables, if required, are provided through licensed teaming partners.
+  -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="#home">
+        <img src="Flag_of_the_United_States.svg.webp" alt="United States flag" width="42" height="28" />
+        <span class="brand-text">
+          <span class="brand-name">JYA<span>.</span> Inc.</span>
+          <span class="brand-tag">Cost Engineering · Estimating · Controls</span>
+        </span>
       </a>
 
-      <button class="nav-toggle" aria-label="Toggle navigation"
-        onclick="document.querySelector('.nav-menu').classList.toggle('open')">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Toggle navigation">
         <span></span><span></span><span></span>
       </button>
 
-      <!-- Main menu with Rural Engineering link -->
-      <ul class="nav-menu">
-        <li><a href="#about">About</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#capabilities">Capabilities</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><a href="https://jya-rural-engineering.com">Rural Engineering</a></li>
-      </ul>
-
+      <nav aria-label="Main navigation">
+        <ul class="nav-menu" id="site-menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#capabilities">Capabilities</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="nav-sister" href="https://jya-rural-engineering.com">Rural Engineering</a></li>
+          <li><a class="nav-sister" href="https://homes-hear-specialist.com">HOMES / HEAR</a></li>
+        </ul>
+      </nav>
     </div>
-  </nav>
+  </header>
 
-  <!-- HERO -->
-  <section class="hero" id="home">
-    <div class="container">
-      <p class="credentials">PE · TS/SCI · PMP · LEED AP BD+C</p>
-      <h1>Mission-Critical<br><span>Project Controls</span></h1>
-      <p class="subtitle">
-        Structured oversight, disciplined reporting, and executive-level clarity for programs
-        operating in high-assurance environments—where accuracy, reliability, and
-        accountability are non-negotiable.
-      </p>
-      <div class="cta-row">
-        <a href="#services" class="btn btn-primary">Explore Services</a>
-        <a href="#contact" class="btn btn-outline">Get in Touch</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="container">
-      <p class="section-label">About</p>
-      <h2 class="section-title">Who We Are</h2>
-      <div class="divider"></div>
-      <div class="about-grid">
-        <div class="about-text">
-          <p><strong>JYA Inc.</strong> is a Plattsmouth, Nebraska–based consulting firm led by John Yonemori-Antal, PE, PMP. We deliver mission-critical project controls, cost engineering, and BIM/VDC strategy for federal agencies, defense programs, and general contractors operating in high-assurance environments.</p>
-          <p>With a global footprint spanning CONUS and OCONUS operations, JYA Inc. brings disciplined program oversight to Tier IV data centers, secure underground facilities, detention infrastructure, aviation programs, and renewable energy initiatives—consistently supporting programs valued from $50M to over $2B.</p>
-          <p>We are registered in SAM.gov and positioned as a small disadvantaged business in a rural, underserved census tract—eligible for SBA mentor-protégé and federal set-aside programs.</p>
-        </div>
-        <div class="about-highlights">
-          <div class="highlight-card"><div class="number">6</div><div class="label">Federal Agencies Served</div></div>
-          <div class="highlight-card"><div class="number">$2B+</div><div class="label">Largest Program Supported</div></div>
-          <div class="highlight-card"><div class="number">CONUS / OCONUS</div><div class="label">Global Footprint</div></div>
-          <div class="highlight-card"><div class="number">TS/SCI</div><div class="label">Clearance Level</div></div>
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container">
+        <p class="hero-kicker">Plattsmouth, Nebraska · Omaha / Offutt AFB Metro</p>
+        <h1>Federal cost engineering, <span>estimating, and project controls</span></h1>
+        <p class="hero-lead">
+          JYA Inc. supports federal, defense, and selected commercial programs with
+          pre-construction and design-phase estimating, DD Form 1391 programming,
+          project controls, and BIM quantity support. The principal performs the work directly.
+        </p>
+        <ul class="credential-row" aria-label="Principal credentials">
+          <li>Active TS/SCI</li>
+          <li>PMP</li>
+          <li>CPE</li>
+          <li>CCP</li>
+          <li>CCM</li>
+          <li>LEED AP BD+C</li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-gold" href="#contact">Contact JYA Inc.</a>
+          <a class="btn btn-outline" href="#experience">Selected Past Performance</a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- SERVICES -->
-  <section id="services">
-    <div class="container">
-      <p class="section-label">Services</p>
-      <h2 class="section-title">What We Deliver</h2>
-      <div class="divider"></div>
-      <p class="section-intro">Five core service lines—each built for environments where failure has national-level consequences.</p>
-      <div class="services-grid">
-        <div class="service-card"><div class="service-icon">◆</div><h3>Mission-Critical Project Controls</h3><p>Structured oversight, disciplined reporting, and executive-level clarity where accountability is essential.</p></div>
-        <div class="service-card"><div class="service-icon">◆</div><h3>Federal / General Contractor Integration</h3><p>Bridging federal requirements with contractor execution to ensure alignment, compliance, and coordinated delivery.</p></div>
-        <div class="service-card"><div class="service-icon">◆</div><h3>BIM / VDC Strategy & Oversight</h3><p>Modeling standards, coordination workflows, and digital execution strategy supporting complex programs.</p></div>
-        <div class="service-card"><div class="service-icon">◆</div><h3>Cost Engineering & Program Assurance</h3><p>Independent cost analysis, risk evaluation, and structured assurance frameworks for informed decisions.</p></div>
-        <div class="service-card"><div class="service-icon">◆</div><h3>Compliance-Aligned Documentation</h3><p>TS/SCI-aware documentation support aligned with federal standards, reporting expectations, and review processes.</p></div>
-        <div class="service-card"><div class="service-icon">◆</div><h3>HOMES / HEAR Energy Modeling</h3><p>Energy rebate modeling, submission packet preparation, and documentation aligned with HOMES/HEAR requirements.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CAPABILITIES -->
-  <section id="capabilities">
-    <div class="container">
-      <p class="section-label">Capabilities</p>
-      <h2 class="section-title">Credentials & Qualifications</h2>
-      <div class="divider"></div>
-      <p class="section-intro">Professional licensure, federal clearance, and industry certifications supporting execution across demanding environments.</p>
-      <div class="cap-grid">
-        <div class="cap-item"><span class="cap-icon">✓</span><span>Professional Engineer (Mechanical & Electrical)</span></div>
-        <div class="cap-item"><span class="cap-icon">✓</span><span>TS/SCI Security Clearance</span></div>
-        <div class="cap-item"><span class="cap-icon">✓</span><span>Project Management Professional (PMP)</span></div>
-        <div class="cap-item"><span class="cap-icon">✓</span><span>LEED AP BD+C</span></div>
-        <div class="cap-item"><span class="cap-icon">✓</span><span>Autodesk Revit Certified Trainer</span></div>
-        <div class="cap-item"><span class="cap-icon">✓</span><span>AGC BIM Certificate</span></div>
-        <div class="cap-item"><span class="cap-icon">✓</span><span>SAM.gov Registered Entity</span></div>
-        <div class="cap-item"><span class="cap-icon">✓</span><span>Nebraska Licensed Contractor (#24979-26)</span></div>
-        <div class="cap-item"><span class="cap-icon">✓</span><span>Small Disadvantaged Business (Rural)</span></div>
-        <div class="cap-item"><span class="cap-icon">✓</span><span>SBA Mentor-Protégé Eligible</span></div>
-        <div class="cap-item"><span class="cap-icon">✓</span><span>CONUS & OCONUS Operations</span></div>
-        <div class="cap-item"><span class="cap-icon">✓</span><span>DD-1391 & Federal Cost Estimating</span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- AGENCY TABLE -->
-  <section id="agency-summary">
-    <div class="container">
-      <p class="section-label">Agency Summary</p>
-      <h2 class="section-title">Experience by Agency</h2>
-      <div class="divider"></div>
-      <p class="section-intro">Federal-brief format overview of representative agency experience, roles, and program scope.</p>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Agency / Client</th>
-              <th>Key Projects</th>
-              <th>Role(s)</th>
-              <th>Scope / Impact</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>DHS — U.S. Customs & Border Protection</td><td>Nationwide detention facilities</td><td>Owner's Representative</td><td>Emergency-funded task orders</td></tr>
-            <tr><td>DoD — U.S. Air Force</td><td>NKO & STRATCOM Tier IV Data Centers</td><td>Project Manager</td><td>$500M+ mission-critical programs</td></tr>
-            <tr><td>DoD — U.S. Army / USACE</td><td>Secure underground infrastructure</td><td>Estimator / PE</td><td>Tier IV data centers & tunnels</td></tr>
-            <tr><td>DoD — U.S. Navy / NAVFAC</td><td>China Lake NAWS & solar programs</td><td>Senior Estimator</td><td>Large-scale aviation & energy</td></tr>
-            <tr><td>DOJ — FBI</td><td>Redstone Arsenal Tier IV Data Center</td><td>Owner's Representative</td><td>Mission-critical delivery</td></tr>
-            <tr><td>Intelligence Community</td><td>NSA Fort Meade & STRATCOM</td><td>BIM/VDC Lead</td><td>TS/SCI SCIF-grade facilities</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <div class="container">
-      <p class="section-label">Experience</p>
-      <h2 class="section-title">Representative Experience</h2>
-      <div class="divider"></div>
-      <p class="section-intro">High-level summaries of mission-critical program experience.</p>
-      <div class="exp-timeline">
-        <div class="exp-item"><h3>Tier IV Data Center Programs</h3><div class="exp-role">Multiple Agencies</div><p>End-to-end project controls for Tier IV programs across CONUS and OCONUS.</p></div>
-        <div class="exp-item"><h3>Secure Underground & Continuity Infrastructure</h3><div class="exp-role">Army, NSA, USSTRATCOM</div><p>Engineering and estimating for classified underground facilities.</p></div>
-        <div class="exp-item"><h3>Detention & Border Security Infrastructure</h3><div class="exp-role">DHS</div><p>Owner's Representative support for detention facilities.</p></div>
-        <div class="exp-item"><h3>Aviation & Renewable Energy Programs</h3><div class="exp-role">U.S. Navy / NAVFAC</div><p>Senior estimating and concept design for aviation and energy programs.</p></div>
-        <div class="exp-item"><h3>HOMES / HEAR Energy Modeling</h3><div class="exp-role">Nebraska & Iowa</div><p>Energy rebate modeling and submission packet preparation.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact">
-    <div class="container">
-      <p class="section-label">Contact</p>
-      <h2 class="section-title">Start a Conversation</h2>
-      <div class="divider"></div>
-      <div class="contact-grid">
-        <div class="contact-details">
-          <p class="section-intro" style="margin-bottom:2rem;">Ready to discuss a program, partnership, or teaming opportunity? Reach out directly—we respond within one business day.</p>
-          <div class="contact-info-item"><span class="ci-icon">✉</span><div><div class="ci-label">Email</div><div class="ci-value"><a href="mailto:john@jyainc.com">john@jyainc.com</a></div></div></div>
-          <div class="contact-info-item"><span class="ci-icon">☎</span><div><div class="ci-label">Phone</div><div class="ci-value"><a href="tel:+14024305418">(402) 430-5418</a></div></div></div>
-          <div class="contact-info-item"><span class="ci-icon">⚑</span><div><div class="ci-label">Office</div><div class="ci-value">302 Prairie Road, Plattsmouth, NE 68048</div></div></div>
-          <div class="contact-info-item"><span class="ci-icon">◆</span><div><div class="ci-label">Registrations</div><div class="ci-value">SAM.gov · DSBS · NE License #24979-26</div></div></div>
-        </div>
-        <div class="contact-form">
-          <form action="#" method="post" onsubmit="return false;">
-            <input type="text" name="name" placeholder="Your Name" required />
-            <input type="email" name="email" placeholder="Your Email" required />
-            <input type="text" name="subject" placeholder="Subject" />
-            <textarea name="message" placeholder="How can we help?" required></textarea>
-            <button type="submit" class="btn btn-primary">Send Message</button>
-            <p style="margin-top:.75rem; font-size:.8rem; color:var(--text-muted);">Note: This form is a static placeholder. Use email for now.</p>
-          </form>
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="section-label">About</p>
+        <h2 class="section-title">JYA Inc. and the principal</h2>
+        <div class="rule"></div>
+        <div class="about-grid">
+          <div class="prose">
+            <p>
+              <strong>JYA Inc.</strong> is a one-person small business based in Plattsmouth, Nebraska,
+              in the Omaha metro and Offutt Air Force Base area, led by John Yonemori-Antal, Owner.
+              The firm is registered in SAM.gov for All Awards. The physical and mailing address is
+              302 Prairie Road, Plattsmouth, NE 68048.
+            </p>
+            <p>
+              JYA Inc. provides cost engineering, pre-construction and design-phase estimating,
+              project controls, and related support for federal, defense, and selected commercial work.
+              The firm is also a State of Nebraska vendor (ID 3160456). Established 24 February 2017.
+            </p>
+            <p>
+              JYA Inc. supports federal cost-estimating requirements as a subcontractor or teaming partner,
+              and on discrete task orders, rather than as sole prime on large multi-year IDIQ contracts.
+              John has more than 20 years of federal estimating, preconstruction, and project-controls experience,
+              including MILCON, USACE, AFCEC, NAVFAC, and Veterans Affairs programs.
+            </p>
+            <p class="note-callout">
+              Stamped professional-engineer deliverables, if required, are provided through licensed teaming partners.
+            </p>
+          </div>
+          <div class="stat-grid" aria-label="Company highlights">
+            <div class="stat-card"><div class="value">2017</div><div class="label">Established</div></div>
+            <div class="stat-card"><div class="value">TS/SCI</div><div class="label">Active clearance</div></div>
+            <div class="stat-card"><div class="value">541330</div><div class="label">Primary NAICS</div></div>
+            <div class="stat-card"><div class="value">Small</div><div class="label">Business size</div></div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- FOOTER -->
-  <footer>
-    <div class="container">
-      <p>© 2026 JYA Inc. All rights reserved.</p>
-      
-      <!-- Clean link to rural site -->
-      <p style="margin-top: 1rem; font-size: 0.9rem;">
-        <a href="https://jya-rural-engineering.com">Rural Infrastructure &amp; Energy Services →</a>
-      </p>
-
-      <div class="footer-links" style="margin-top: 1rem;">
-        <a href="#home">Home</a>
-        <a href="#services">Services</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
+    <!-- SERVICES: six core lines -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <p class="section-label">Services</p>
+        <h2 class="section-title">Six core service lines</h2>
+        <div class="rule"></div>
+        <p class="section-intro">
+          Each assignment is scoped for discrete estimating, programming, controls, or owner-side support.
+          Delivery is available in the Omaha / Council Bluffs / Offutt AFB area and by remote or hybrid arrangement.
+        </p>
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">01</div>
+            <h3>Cost Engineering &amp; Pre-Construction Estimating</h3>
+            <p>
+              Pre-construction and design-phase cost estimating for facilities and infrastructure,
+              including federal and military construction, MILCON, and mission-critical facilities.
+              Independent Government Estimates, conceptual through hard-bid pricing, and estimate review.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">02</div>
+            <h3>DD Form 1391 Programming Support</h3>
+            <p>
+              Programming-estimate support for DD Form 1391 packages, including concept designs and estimates.
+              Recent federal work includes Offutt Air Force Base flood-recovery programming in 2019.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">03</div>
+            <h3>Project Controls / Scheduling / EVMS</h3>
+            <p>
+              Project controls, schedule support, and earned value management, included on most projects.
+              Cost and schedule performance, forecasting, and contractor schedule interface on federal programs.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">04</div>
+            <h3>BIM/VDC &amp; Quantity Support</h3>
+            <p>
+              BIM and quantity support, concept design, and design-build estimating.
+              Quantity workflows using Revit / BIM, Autodesk QTO / Forma, and related takeoff tools.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">05</div>
+            <h3>Owner’s Representative &amp; Federal/GC Integration</h3>
+            <p>
+              Owner’s-representative and quality-assurance support on federal construction programs,
+              including design reviews, pay-estimate review, and coordination between government requirements and contractor execution.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">06</div>
+            <h3>HOMES/HEAR &amp; Energy Support</h3>
+            <p>
+              Energy rebate modeling, submission packet preparation, and documentation aligned with
+              HOMES/HEAR requirements for Nebraska and Iowa. Rural infrastructure support is available through the sister practice.
+            </p>
+            <a href="https://homes-hear-specialist.com">HOMES / HEAR specialist site →</a>
+            <a href="https://jya-rural-engineering.com">Rural engineering site →</a>
+          </article>
+        </div>
       </div>
+    </section>
+
+    <!-- CAPABILITIES -->
+    <section class="section" id="capabilities">
+      <div class="container">
+        <p class="section-label">Capabilities</p>
+        <h2 class="section-title">Credentials, clearance, and tools</h2>
+        <div class="rule"></div>
+        <p class="section-intro">
+          Federal clearance, estimating credentials, and the software used for takeoff, pricing, and BIM quantity support.
+        </p>
+        <div class="cap-grid">
+          <div class="cap-item"><span class="mark" aria-hidden="true">✓</span><span>Active TS/SCI Clearance</span></div>
+          <div class="cap-item"><span class="mark" aria-hidden="true">✓</span><span>Project Management Professional (PMP)</span></div>
+          <div class="cap-item"><span class="mark" aria-hidden="true">✓</span><span>Certified Professional Estimator (CPE)</span></div>
+          <div class="cap-item"><span class="mark" aria-hidden="true">✓</span><span>Certified Cost Professional (CCP)</span></div>
+          <div class="cap-item"><span class="mark" aria-hidden="true">✓</span><span>Certified Construction Manager (CCM)</span></div>
+          <div class="cap-item"><span class="mark" aria-hidden="true">✓</span><span>LEED AP BD+C</span></div>
+          <div class="cap-item"><span class="mark" aria-hidden="true">✓</span><span>Autodesk Revit Certified Trainer</span></div>
+          <div class="cap-item"><span class="mark" aria-hidden="true">✓</span><span>AGC Certificate of Management — BIM</span></div>
+          <div class="cap-item"><span class="mark" aria-hidden="true">✓</span><span>SAM.gov Registered (All Awards)</span></div>
+          <div class="cap-item"><span class="mark" aria-hidden="true">✓</span><span>Nebraska Contractor Reg. #24979-26</span></div>
+        </div>
+
+        <h3 class="section-title" style="margin-top:2.4rem; font-size:1.3rem;">Estimating and technical tools</h3>
+        <div class="rule"></div>
+        <div class="tools-grid">
+          <article class="tool-card">
+            <h3>InEight Estimating Suite</h3>
+            <p>Estimating platform used for structured takeoff, pricing, and estimate assembly.</p>
+          </article>
+          <article class="tool-card">
+            <h3>Sage Timberline Estimating</h3>
+            <p>Cost databases and estimate production for facilities and construction packages.</p>
+          </article>
+          <article class="tool-card">
+            <h3>Autodesk QTO / Forma</h3>
+            <p>Quantity takeoff and model-based measurement supporting design-phase estimates.</p>
+          </article>
+          <article class="tool-card">
+            <h3>Revit / BIM</h3>
+            <p>Model-based quantity support, concept design, and BIM coordination workflows.</p>
+          </article>
+          <article class="tool-card">
+            <h3>Federal estimating systems</h3>
+            <p>MII (MCACES), PACES, ACEIT, USACE RMS, RS Means, and related federal cost tools.</p>
+          </article>
+          <article class="tool-card">
+            <h3>Scheduling and controls</h3>
+            <p>Primavera P6, Microsoft Project, EVMS, Monte Carlo risk analysis, Bluebeam, and Navisworks.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIFFERENTIATORS -->
+    <section class="section section-alt" id="differentiators">
+      <div class="container">
+        <p class="section-label">Differentiators</p>
+        <h2 class="section-title">How JYA Inc. is staffed and delivered</h2>
+        <div class="rule"></div>
+        <div class="diff-grid">
+          <article class="diff-card">
+            <h3>Principal performs the work</h3>
+            <p>The principal performs the work directly, which suits discrete estimating, 1391, and project-controls assignments.</p>
+          </article>
+          <article class="diff-card">
+            <h3>Plattsmouth / Omaha / Offutt AFB</h3>
+            <p>Based in Plattsmouth, Nebraska, with availability in the Omaha / Council Bluffs / Offutt AFB area and for remote or hybrid delivery.</p>
+          </article>
+          <article class="diff-card">
+            <h3>Recent federal programs</h3>
+            <p>Recent federal experience includes Offutt flood-recovery 1391s and estimating, USSTRATCOM and NKO mission-critical programs, and FBI Redstone campus support.</p>
+          </article>
+          <article class="diff-card">
+            <h3>Teaming and licensed support</h3>
+            <p>Available as a subcontractor or teaming partner. Stamped professional-engineer deliverables, if required, are provided through licensed teaming partners.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <p class="section-label">Selected Past Performance</p>
+        <h2 class="section-title">Representative federal and mission-critical work</h2>
+        <div class="rule"></div>
+        <p class="section-intro">
+          Unclassified summaries drawn from the JYA Inc. Capabilities Statement and the principal’s
+          preconstruction estimating record. Classified work is omitted.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Program</th>
+                <th>Agency / Location</th>
+                <th>Support</th>
+                <th>Period</th>
+                <th>Program magnitude</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Program">Offutt AFB, Non-Kinetic Operations (NKO) Tier IV data center</td>
+                <td data-label="Agency / Location">Department of Defense / U.S. Air Force, Omaha, Nebraska</td>
+                <td data-label="Support">Project management including estimates, design reviews, schedule, and execution</td>
+                <td data-label="Period">2023–2027</td>
+                <td data-label="Program magnitude">$500 million; completion in 2027</td>
+              </tr>
+              <tr>
+                <td data-label="Program">FBI North Campus, Redstone Arsenal, including Tier IV data center</td>
+                <td data-label="Agency / Location">Department of Justice / FBI, Huntsville, Alabama</td>
+                <td data-label="Support">Senior construction project manager and owner’s-representative / quality-assurance support</td>
+                <td data-label="Period">May 2022–22 September 2023</td>
+                <td data-label="Program magnitude">$1.5 billion; program completed</td>
+              </tr>
+              <tr>
+                <td data-label="Program">USSTRATCOM Tier IV data center, Offutt AFB</td>
+                <td data-label="Agency / Location">U.S. Air Force, Omaha, Nebraska</td>
+                <td data-label="Support">Project controls, estimating, scheduling, and BIM</td>
+                <td data-label="Period">2016–2022</td>
+                <td data-label="Program magnitude">$1.5 billion; program completed</td>
+              </tr>
+              <tr>
+                <td data-label="Program">Offutt AFB flood recovery and revised master plan</td>
+                <td data-label="Agency / Location">AFCEC / 55th Civil Engineer Squadron and NC3 Enterprise Center</td>
+                <td data-label="Support">DD Form 1391s with concept designs and estimates; later AFCEC Natural Disaster Recovery execution support</td>
+                <td data-label="Period">2019–2021; execution support from October 2023</td>
+                <td data-label="Program magnitude">Estimating of new and repair work exceeded $750 million</td>
+              </tr>
+              <tr>
+                <td data-label="Program">Veterans Affairs Sheridan campus</td>
+                <td data-label="Agency / Location">Department of Veterans Affairs, Sheridan, Wyoming</td>
+                <td data-label="Support">Design-build estimates for twelve new construction projects, including a 3D site plan and individual 3D models</td>
+                <td data-label="Period">2020</td>
+                <td data-label="Program magnitude">—</td>
+              </tr>
+              <tr>
+                <td data-label="Program">Veterans Affairs Medical Centers</td>
+                <td data-label="Agency / Location">Department of Veterans Affairs, nationwide</td>
+                <td data-label="Support">Estimating for security improvements and construction packages, including a hospital-replacement estimate; about 100 property condition assessments in 2018–2019</td>
+                <td data-label="Period">2018</td>
+                <td data-label="Program magnitude">Hospital-replacement program magnitude over $500 million</td>
+              </tr>
+              <tr>
+                <td data-label="Program">Naval Air Weapons Station China Lake</td>
+                <td data-label="Agency / Location">NAVFAC / NAVAIR, China Lake, California</td>
+                <td data-label="Support">Estimates for several projects under 35 percent design</td>
+                <td data-label="Period">2020</td>
+                <td data-label="Program magnitude">Greater than $2 billion</td>
+              </tr>
+              <tr>
+                <td data-label="Program">MILSTAR national-security antennas, USSTRATCOM</td>
+                <td data-label="Agency / Location">USSTRATCOM</td>
+                <td data-label="Support">Concept designs, estimates, and design through 100 percent</td>
+                <td data-label="Period">2019–2022</td>
+                <td data-label="Program magnitude">—</td>
+              </tr>
+              <tr>
+                <td data-label="Program">AFCEC worldwide estimating</td>
+                <td data-label="Agency / Location">AFCEC, CONUS and OCONUS</td>
+                <td data-label="Support">Ninety-six CONUS and OCONUS estimates, including a 2019 Molesworth Range CFTP response and estimate reviews</td>
+                <td data-label="Period">2019–2020</td>
+                <td data-label="Program magnitude">—</td>
+              </tr>
+              <tr>
+                <td data-label="Program">Joint processing facilities, including Eagle Pass and El Paso</td>
+                <td data-label="Agency / Location">DHS / U.S. Customs and Border Protection</td>
+                <td data-label="Support">Estimate reviews for large-scale joint processing facilities</td>
+                <td data-label="Period">2022</td>
+                <td data-label="Program magnitude">—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">
+          Dollar figures represent overall program magnitudes, not JYA Inc. contract prices.
+          Dates above follow the April 2024 unclassified project overview and February 2024 work-history record cited in the Capabilities Statement.
+        </p>
+
+        <h3 class="section-title" style="margin-top:2.4rem; font-size:1.3rem;">Additional unclassified engagements</h3>
+        <div class="rule"></div>
+        <div class="extra-list">
+          <article class="extra-item">
+            <h3>Veterans Affairs Reno Building 1D seismic renovation</h3>
+            <p>Department of Veterans Affairs, Reno, Nevada. Estimated the approximately $230 million phased seismic renovation within 0.2% of the Veterans Affairs target, plus critical-power, generator, clinic, and design-build parking garage estimates. Period: March 2017–March 2019.</p>
+          </article>
+          <article class="extra-item">
+            <h3>SATCOM / MILSTAR replacement, Offutt AFB</h3>
+            <p>U.S. Air Force, Offutt AFB, Nebraska. The $99.2 million project was carried from programming, Independent Government Estimate, and RFP development through contractor bid evaluation and award.</p>
+          </article>
+          <article class="extra-item">
+            <h3>Nellis AFB Information Facility (SCIF) and utilities</h3>
+            <p>U.S. Air Force, Nellis AFB, Nevada. DD Form 1391 programming and cost estimates for a SCIF, data center, central plant, standby generator, and fuel tank.</p>
+          </article>
+          <article class="extra-item">
+            <h3>NAVFAC Guantanamo Bay energy-savings project</h3>
+            <p>NAVFAC, Guantanamo Bay. Third-party government review of approximately $829 million in task estimates and project schedules.</p>
+          </article>
+          <article class="extra-item">
+            <h3>Pacific military program — Futenma, Camp Schwab, and Guam relocation</h3>
+            <p>NAVFAC / U.S. Marine Corps. Estimated and scheduled 300+ projects, up to approximately $4 billion in 2008 dollars, including Apra Harbor and CVN berthing and dredging estimates.</p>
+          </article>
+          <article class="extra-item">
+            <h3>Offutt AFB new headquarters project controls</h3>
+            <p>U.S. Air Force, Offutt AFB, Nebraska. Project controls, Primavera P6 scheduling, cost estimating, and contractor schedule and submittal interface on the 1.2 million square-foot headquarters building.</p>
+          </article>
+        </div>
+        <p class="table-note">
+          Additional dollar figures above are program or estimate magnitudes from the principal’s unclassified résumé, not JYA Inc. contract prices.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <p class="section-label">Contact</p>
+        <h2 class="section-title">Direct contact and procurement facts</h2>
+        <div class="rule"></div>
+        <p class="section-intro">
+          Reach John Yonemori-Antal, Owner, for estimating, 1391, project-controls, or teaming discussions.
+        </p>
+        <div class="contact-grid">
+          <div>
+            <div class="contact-actions">
+              <a class="action-card" href="mailto:jyainc@outlook.com">
+                <span class="label">Email</span>
+                <span class="value">jyainc@outlook.com</span>
+              </a>
+              <a class="action-card" href="tel:+14024305418">
+                <span class="label">Call</span>
+                <span class="value">(402) 430-5418</span>
+              </a>
+              <a class="action-card" href="https://www.linkedin.com/in/jya402">
+                <span class="label">LinkedIn</span>
+                <span class="value">linkedin.com/in/jya402</span>
+              </a>
+            </div>
+            <p class="office-line">
+              Office: 302 Prairie Road, Plattsmouth, NE 68048<br />
+              John Yonemori-Antal, Owner, JYA Inc.
+            </p>
+          </div>
+
+          <aside class="facts-card" aria-labelledby="facts-heading">
+            <h3 id="facts-heading">Federal Procurement Quick Facts</h3>
+            <p class="facts-lead">Use these identifiers for SAM.gov, teaming, and source-selection packages.</p>
+            <dl class="facts-list">
+              <div>
+                <dt>Legal Name</dt>
+                <dd>JYA Inc. (JYA, INC.)</dd>
+              </div>
+              <div>
+                <dt>UEI</dt>
+                <dd>ZC7RMSNUJH81</dd>
+              </div>
+              <div>
+                <dt>CAGE</dt>
+                <dd>1Z2V0</dd>
+              </div>
+              <div>
+                <dt>Primary NAICS</dt>
+                <dd>541330 (Engineering Services)</dd>
+              </div>
+              <div>
+                <dt>Key secondary NAICS</dt>
+                <dd>541611, 541618, 541690, 541340, 541350, 541370, 236220, 237130</dd>
+              </div>
+              <div>
+                <dt>Registrations</dt>
+                <dd>SAM.gov Registered (All Awards) · Small Business · State of Nebraska Vendor ID 3160456 · Nebraska Contractor Reg. #24979-26</dd>
+              </div>
+              <div>
+                <dt>Delivery</dt>
+                <dd>Plattsmouth, NE (Omaha / Offutt AFB Metro) · Subcontractor &amp; Teaming Partner · Remote / Hybrid / CONUS &amp; OCONUS</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>JYA Inc.</h2>
+          <p>Cost engineering, pre-construction estimating, and project controls from Plattsmouth, Nebraska.</p>
+        </div>
+        <div>
+          <h2>On this site</h2>
+          <ul class="footer-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#capabilities">Capabilities</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Sister practices</h2>
+          <ul class="footer-sister">
+            <li><a href="https://jya-rural-engineering.com">Rural Engineering &amp; Infrastructure</a></li>
+            <li><a href="https://homes-hear-specialist.com">HOMES / HEAR Energy Support</a></li>
+            <li><a href="https://www.linkedin.com/in/jya402">LinkedIn</a></li>
+            <li><a href="mailto:jyainc@outlook.com">jyainc@outlook.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-meta">© 2026 JYA Inc. All rights reserved. UEI ZC7RMSNUJH81 · CAGE 1Z2V0</p>
     </div>
   </footer>
 
   <script>
-    document.querySelectorAll('a[href^="#"]').forEach(a => {
-      a.addEventListener('click', e => {
-        const target = document.querySelector(a.getAttribute('href'));
-        if (target) {
-          e.preventDefault();
-          target.scrollIntoView({ behavior: 'smooth' });
-          const menu = document.querySelector('.nav-menu');
-          if (menu) menu.classList.remove('open');
-        }
-      });
+    /* Mobile navigation: open/close the menu and collapse it after an in-page jump. */
+    const toggle = document.querySelector(".nav-toggle");
+    const menu = document.querySelector(".nav-menu");
+
+    toggle.addEventListener("click", () => {
+      const open = menu.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", String(open));
     });
 
-    const navEl = document.querySelector('nav');
-    window.addEventListener('scroll', () => {
-      navEl.style.background = window.scrollY > 60
-        ? 'rgba(11, 26, 46, .97)'
-        : 'rgba(11, 26, 46, .92)';
+    document.querySelectorAll('a[href^="#"]').forEach((link) => {
+      link.addEventListener("click", (event) => {
+        const target = document.querySelector(link.getAttribute("href"));
+        if (!target) return;
+        event.preventDefault();
+        target.scrollIntoView({ behavior: "smooth" });
+        menu.classList.remove("open");
+        toggle.setAttribute("aria-expanded", "false");
+      });
     });
   </script>
 </body>
